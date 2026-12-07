@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Class vs AI: Mystery Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="top">
+      <h1>Class vs <span>AI</span> 🕵️ Mystery Card</h1>
+      <div class="score">
+        <div class="sb" style="--c:#1fa968">🙋 Class<b id="sc">0</b></div>
+        <div class="sb" style="--c:#e0446a">🤖 AI<b id="sa">0</b></div>
+      </div>
+    </div>
+
+    <div class="info">
+      <span id="no"></span>
+      <span class="pts" id="pt"></span>
+    </div>
+
+    <div class="card" id="card">
+      <div id="play">
+        <div class="q">❓</div>
+        <div id="clues"></div>
+      </div>
+      <div id="ans"></div>
+      <div id="fin"></div>
+    </div>
+
+    <div class="btns">
+      <button id="rv">💡 Reveal next clue</button>
+      <button class="g" id="ok">✅ Class guessed it!</button>
+      <button class="r" id="no2">🤖 Show answer (AI +2)</button>
+      <button class="d" id="nx">Next mystery ➜</button>
+    </div>
+
+    <div id="tip">
+      Whole class talks quietly, then answers together.
+      Fewer clues used means more points!
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
